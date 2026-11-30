@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Meet – Manage meeting</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:#1B1F24;background:#F4F5F7}
+a{color:#1F5FBF}a:hover{color:#174A96}
+summary{list-style:none}summary::-webkit-details-marker{display:none}.meet-menu a:hover{background:#F4F5F7;color:#1B1F24}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #F4F5F7">
+<header style="background: #FFFFFF; border-bottom: 1px solid #D8DCE1">
+<div style="max-width: 1120px; margin: 0 auto; padding: 8px 24px; min-height: 56px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px">
+<a href="Home.dc.html" style="display: flex; align-items: center; gap: 8px; font-size: 18px; font-weight: 700; color: #1B1F24; text-decoration: none"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F5FBF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"></rect><path d="M16 10l6-3v10l-6-3z"></path></svg>Meet</a>
+<nav aria-label="Main" style="display: flex; gap: 4px; flex: 1 1 auto">
+<a href="Home.dc.html" aria-current="page" style="display: flex; align-items: center; min-height: 40px; padding: 0 12px; border-radius: 6px; background: #E8EFFA; color: #174A96; font-size: 15px; font-weight: 600; text-decoration: none">Rooms</a>
+<a href="Admin.dc.html" style="display: flex; align-items: center; min-height: 40px; padding: 0 12px; border-radius: 6px; color: #1B1F24; font-size: 15px; text-decoration: none">Admin</a>
+</nav>
+<details class="meet-menu" style="position: relative">
+<summary aria-label="Account menu for Sam Lee" style="display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 8px 0 4px; border-radius: 999px; cursor: pointer; font-size: 14px; font-weight: 600; color: #1B1F24"><span aria-hidden="true" style="width: 32px; height: 32px; border-radius: 50%; background: #1F5FBF; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700">SL</span>Sam Lee<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#59616B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<div style="position: absolute; right: 0; top: calc(100% + 6px); z-index: 10; width: 240px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; box-shadow: 0 8px 24px rgba(20, 30, 45, 0.14); padding: 6px; display: flex; flex-direction: column; gap: 2px">
+<div style="padding: 8px 10px 10px; margin-bottom: 4px; border-bottom: 1px solid #E4E7EB; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; font-weight: 600">Sam Lee</span><span style="font-size: 13px; color: #59616B">slee · signed in at site Y</span></div>
+<a href="ChangePassword.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 10px; border-radius: 6px; color: #1B1F24; text-decoration: none; font-size: 14px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#59616B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"></circle><path d="M10.8 12.2L20 3M17 6l3 3M15 8l2 2"></path></svg>Change password</a>
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 10px; border-radius: 6px; color: #1B1F24; text-decoration: none; font-size: 14px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#59616B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4h4a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-4M10 17l-5-5 5-5M5 12h11"></path></svg>Sign out</a>
+</div>
+</details>
+</div>
+</header>
+<main style="max-width: 1120px; margin: 0 auto; padding: 32px 24px 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<a href="Home.dc.html" style="font-size: 14px">Rooms</a>
+<h1 style="margin: 0; font-size: 28px; font-weight: 600">Weekly operations sync</h1>
+<p style="margin: 0; font-size: 15px; color: #59616B">You're an owner of this meeting</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<section aria-labelledby="live-h" style="background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 id="live-h" style="margin: 0; display: flex; align-items: center; gap: 8px; font-size: 18px; font-weight: 600"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #1D7A4C"></span>Meeting live</h2>
+<p style="margin: 0; font-size: 15px; color: #59616B">Started 09:02 · running on site Y's server · 14 people</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #1F5FBF; color: #FFFFFF; border: 0; border-radius: 6px; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Join</button>
+<button type="button" onClick="{{ askEnd }}" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border: 1px solid #C9A6A3; border-radius: 6px; background: #FFFFFF; color: #9B2C24; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">End meeting for everyone</button>
+</div>
+</div>
+<sc-if value="{{ confirmingEnd }}" hint-placeholder-val="{{ false }}">
+<div role="alertdialog" aria-labelledby="end-h" aria-describedby="end-d" style="display: flex; flex-direction: column; gap: 12px; padding: 16px; background: #FDF1F0; border: 1px solid #E2B4AF; border-radius: 6px">
+<strong id="end-h" style="font-size: 15px">End the meeting for everyone?</strong>
+<span id="end-d" style="font-size: 14px; line-height: 20px; color: #3D444C">All 14 people leave the meeting, and the room is deleted. To meet again, start a new meeting.</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<a href="Home.dc.html" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; background: #B3261E; color: #FFFFFF; border-radius: 6px; font-size: 14px; font-weight: 600; text-decoration: none">End meeting</a>
+<button type="button" onClick="{{ cancelEnd }}" style="min-height: 40px; padding: 0 16px; background: #FFFFFF; color: #1B1F24; border: 1px solid #B9C0C9; border-radius: 6px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Keep it running</button>
+</div>
+</div>
+</sc-if>
+<div style="border-top: 1px solid #E4E7EB; padding-top: 16px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 14px; font-weight: 600; color: #59616B">Who's in the room</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 4px 24px; font-size: 15px">
+<li style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0"><span>Priya Nair</span><span style="color: #59616B">Moderator</span></li>
+<li style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0"><span>R. Okafor</span><span style="color: #59616B">Viewer</span></li>
+<li style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0"><span>D. Silva</span><span style="color: #59616B">Viewer</span></li>
+<li style="display: flex; justify-content: space-between; gap: 8px; padding: 6px 0"><span>M. Chen</span><span style="color: #59616B">Viewer</span></li>
+</ul>
+<p style="margin: 0; font-size: 14px; color: #59616B">And 10 more.</p>
+</div>
+</section>
+</div>
+<aside style="flex: 1 1 280px; min-width: 0; background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 16px">
+<section aria-labelledby="owners-h" style="display: flex; flex-direction: column; gap: 10px; padding-bottom: 16px; border-bottom: 1px solid #E4E7EB">
+<h2 id="owners-h" style="margin: 0; font-size: 15px; font-weight: 600">Owners</h2>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 4px; font-size: 14px">
+<li style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px"><span>Sam Lee <span style="color: #59616B">(you)</span></span><button type="button" aria-label="Remove Sam Lee as owner" style="display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 0; border-radius: 6px; background: transparent; color: #59616B; cursor: pointer"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></li>
+<li style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px"><span>Priya Nair</span><button type="button" aria-label="Remove Priya Nair as owner" style="display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 0; border-radius: 6px; background: transparent; color: #59616B; cursor: pointer"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></li>
+</ul>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #3D444C">Add an owner
+<input type="search" placeholder="Search by name or username" style="min-height: 40px; box-sizing: border-box; padding: 0 12px; border: 1px solid #858E99; border-radius: 6px; font: inherit; font-weight: 400; font-size: 14px; color: #1B1F24">
+</label>
+<p style="margin: 0; font-size: 13px; line-height: 18px; color: #59616B">At least one owner must stay. Someone removed while in the meeting keeps their role until they leave and join again.</p>
+</section>
+<h2 style="margin: 0; font-size: 15px; font-weight: 600">Room settings</h2>
+<dl style="margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 10px 16px; font-size: 14px">
+<dt style="color: #59616B">Room password</dt><dd style="margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px"><span>Set · owners don't need it</span><sc-if value="{{ notChanging }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ startChange }}" style="padding: 0; border: 0; background: transparent; color: #1F5FBF; font: inherit; font-size: 14px; font-weight: 600; text-decoration: underline; cursor: pointer">Change</button></sc-if></dd>
+<dt style="color: #59616B">Mute on join</dt><dd style="margin: 0">On · change it in the meeting</dd>
+<dt style="color: #59616B">Waiting room</dt><dd style="margin: 0">Off · change it in the meeting</dd>
+<dt style="color: #59616B">Recording</dt><dd style="margin: 0">Never</dd>
+</dl>
+<sc-if value="{{ changing }}" hint-placeholder-val="{{ false }}">
+<form style="margin: 0; display: flex; flex-direction: column; gap: 12px; padding: 16px; background: #F9FAFB; border: 1px solid #D8DCE1; border-radius: 6px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">New room password
+<input type="password" required aria-required="true" autocomplete="new-password" style="min-height: 40px; box-sizing: border-box; padding: 0 12px; border: 1px solid #858E99; border-radius: 6px; font: inherit; font-weight: 400; font-size: 14px; color: #1B1F24; background: #FFFFFF">
+</label>
+<p style="margin: 0; font-size: 13px; line-height: 18px; color: #59616B">People already in the meeting stay in. Anyone who joins after this needs the new password.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" onClick="{{ stopChange }}" style="min-height: 40px; padding: 0 16px; background: #1F5FBF; color: #FFFFFF; border: 0; border-radius: 6px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Save password</button>
+<button type="button" onClick="{{ stopChange }}" style="min-height: 40px; padding: 0 16px; background: #FFFFFF; color: #1B1F24; border: 1px solid #B9C0C9; border-radius: 6px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Cancel</button>
+</div>
+</form>
+</sc-if>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #59616B">This room is deleted when the meeting ends. To meet again, start a new meeting.</p>
+</aside>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"changingPassword":{"editor":"boolean","default":false,"section":"State"},"$preview":{"width":1280,"height":1000}}'>
+class Component extends DCLogic {
+renderVals() {
+const changing = this.state.changing ?? (this.props.changingPassword ?? false);
+return {
+changing,
+notChanging: !changing,
+confirmingEnd: !!this.state.confirmingEnd,
+askEnd: () => this.setState({ confirmingEnd: true }),
+cancelEnd: () => this.setState({ confirmingEnd: false }),
+startChange: () => this.setState({ changing: true }),
+stopChange: () => this.setState({ changing: false })
+};
+}
+}
+</script>
+</body>
+</html>

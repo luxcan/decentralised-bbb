@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Meet – Sign in</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:#1B1F24;background:#F4F5F7}
+a{color:#1F5FBF}a:hover{color:#174A96}
+</style>
+</helmet>
+<div style="min-height: 100vh; box-sizing: border-box; background: #F4F5F7; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 48px 16px; gap: 24px">
+<div style="display: flex; align-items: center; gap: 10px; font-size: 24px; font-weight: 700">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1F5FBF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"></rect><path d="M16 10l6-3v10l-6-3z"></path></svg>
+<span>Meet</span>
+</div>
+<main style="width: 100%; max-width: 420px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<h1 style="margin: 0; font-size: 22px; font-weight: 600">Sign in</h1>
+<sc-if value="{{ passwordChanged }}" hint-placeholder-val="{{ false }}">
+<div role="status" style="background: #E3F1EA; border: 1px solid #A8D1BB; border-radius: 6px; padding: 12px 14px; font-size: 14px; line-height: 20px; color: #1D5E3D">Password changed. Sign in with your new password.</div>
+</sc-if>
+<sc-if value="{{ showError }}" hint-placeholder-val="{{ false }}">
+<div role="alert" style="background: #FCEFE3; border: 1px solid #E3B58C; border-radius: 6px; padding: 12px 14px; font-size: 14px; line-height: 20px; color: #7A3A06">That username or password isn't right. Check you're using your System O account, not your laptop account.</div>
+</sc-if>
+<form style="display: flex; flex-direction: column; gap: 16px; margin: 0">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Username
+<input type="text" autocomplete="username" placeholder="for example slee" style="min-height: 44px; box-sizing: border-box; padding: 0 12px; border: 1px solid #858E99; border-radius: 6px; font: inherit; font-weight: 400; font-size: 15px; background: #FFFFFF; color: #1B1F24">
+</label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Password
+<input type="password" autocomplete="current-password" style="min-height: 44px; box-sizing: border-box; padding: 0 12px; border: 1px solid #858E99; border-radius: 6px; font: inherit; font-weight: 400; font-size: 15px; background: #FFFFFF; color: #1B1F24">
+</label>
+<a href="Home.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 44px; background: #1F5FBF; color: #FFFFFF; border-radius: 6px; font-weight: 600; font-size: 15px; text-decoration: none">Sign in</a>
+</form></main>
+<p style="margin: 0; font-size: 13px; color: #59616B">You're connected to site Y</p>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"showError":{"editor":"boolean","default":false,"section":"State"},"passwordChanged":{"editor":"boolean","default":false,"section":"State"},"$preview":{"width":1280,"height":800}}'>
+class Component extends DCLogic {
+renderVals() {
+return { showError: this.props.showError ?? false, passwordChanged: this.props.passwordChanged ?? false };
+}
+}
+</script>
+</body>
+</html>

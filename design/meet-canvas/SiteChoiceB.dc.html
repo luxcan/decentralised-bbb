@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Site choice – Option B, dropdown</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:#1B1F24;background:#F4F5F7}
+a{color:#1F5FBF}a:hover{color:#174A96}
+</style>
+</helmet>
+<div style="width: 760px; box-sizing: border-box; padding: 32px; background: #F4F5F7">
+<form style="margin: 0; background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Host on
+<select style="min-height: 44px; max-width: 360px; box-sizing: border-box; padding: 0 12px; border: 1px solid #858E99; border-radius: 6px; font: inherit; font-weight: 400; font-size: 15px; color: #1B1F24; background: #FFFFFF">
+<option selected>Automatic (site Y right now)</option>
+<option>Site X · light</option>
+<option>Site Y · busy · your site</option>
+</select>
+</label>
+<div aria-label="Current load at each site" role="group" style="display: flex; flex-direction: column; gap: 8px; padding: 14px 16px; background: #F9FAFB; border: 1px solid #E4E7EB; border-radius: 6px">
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) 150px; align-items: center; gap: 12px; font-size: 13px">
+<span style="font-weight: 600">Site X</span>
+<span aria-hidden="true" style="height: 8px; border-radius: 4px; background: #E4E7EB; overflow: hidden"><span style="display: block; width: 38%; height: 100%; background: #1D7A4C"></span></span>
+<span style="color: #3D444C">Light · 52 people</span>
+</div>
+<div style="display: grid; grid-template-columns: 56px minmax(0, 1fr) 150px; align-items: center; gap: 12px; font-size: 13px">
+<span style="font-weight: 600">Site Y</span>
+<span aria-hidden="true" style="height: 8px; border-radius: 4px; background: #E4E7EB; overflow: hidden"><span style="display: block; width: 74%; height: 100%; background: #C9773A"></span></span>
+<span style="color: #3D444C">Busy · 84 people</span>
+</div>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 18px; color: #59616B">Most people should leave this on Automatic.</p>
+</form>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":760,"height":380}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

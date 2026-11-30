@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Meet – Admin</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:#1B1F24;background:#F4F5F7}
+a{color:#1F5FBF}a:hover{color:#174A96}
+summary{list-style:none}summary::-webkit-details-marker{display:none}.meet-menu a:hover{background:#F4F5F7;color:#1B1F24}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid #E4E7EB;font-size:14px;vertical-align:middle}
+th{font-size:13px;font-weight:600;color:#59616B;background:#F9FAFB}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #F4F5F7">
+<header style="background: #FFFFFF; border-bottom: 1px solid #D8DCE1">
+<div style="max-width: 1120px; margin: 0 auto; padding: 8px 24px; min-height: 56px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px">
+<a href="Home.dc.html" style="display: flex; align-items: center; gap: 8px; font-size: 18px; font-weight: 700; color: #1B1F24; text-decoration: none"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F5FBF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"></rect><path d="M16 10l6-3v10l-6-3z"></path></svg>Meet</a>
+<nav aria-label="Main" style="display: flex; gap: 4px; flex: 1 1 auto">
+<a href="Home.dc.html" style="display: flex; align-items: center; min-height: 40px; padding: 0 12px; border-radius: 6px; color: #1B1F24; font-size: 15px; text-decoration: none">Rooms</a>
+<a href="Admin.dc.html" aria-current="page" style="display: flex; align-items: center; min-height: 40px; padding: 0 12px; border-radius: 6px; background: #E8EFFA; color: #174A96; font-size: 15px; font-weight: 600; text-decoration: none">Admin</a>
+</nav>
+<details class="meet-menu" style="position: relative">
+<summary aria-label="Account menu for Sam Lee" style="display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 8px 0 4px; border-radius: 999px; cursor: pointer; font-size: 14px; font-weight: 600; color: #1B1F24"><span aria-hidden="true" style="width: 32px; height: 32px; border-radius: 50%; background: #1F5FBF; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700">SL</span>Sam Lee<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#59616B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<div style="position: absolute; right: 0; top: calc(100% + 6px); z-index: 10; width: 240px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; box-shadow: 0 8px 24px rgba(20, 30, 45, 0.14); padding: 6px; display: flex; flex-direction: column; gap: 2px">
+<div style="padding: 8px 10px 10px; margin-bottom: 4px; border-bottom: 1px solid #E4E7EB; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; font-weight: 600">Sam Lee</span><span style="font-size: 13px; color: #59616B">slee · signed in at site Y</span></div>
+<a href="ChangePassword.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 10px; border-radius: 6px; color: #1B1F24; text-decoration: none; font-size: 14px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#59616B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"></circle><path d="M10.8 12.2L20 3M17 6l3 3M15 8l2 2"></path></svg>Change password</a>
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 10px; border-radius: 6px; color: #1B1F24; text-decoration: none; font-size: 14px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#59616B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4h4a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-4M10 17l-5-5 5-5M5 12h11"></path></svg>Sign out</a>
+</div>
+</details>
+</div>
+</header>
+<main style="max-width: 1120px; margin: 0 auto; padding: 32px 24px 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
+<h1 style="margin: 0; font-size: 26px; font-weight: 600">Admin</h1>
+<nav aria-label="Admin sections" style="display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid #D8DCE1">
+<a href="Admin.dc.html" aria-current="page" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; margin-bottom: -1px; border-bottom: 3px solid #1F5FBF; color: #174A96; font-size: 15px; font-weight: 600; text-decoration: none">Overview</a>
+<a href="AdminAudit.dc.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; margin-bottom: -1px; border-bottom: 3px solid transparent; color: #1B1F24; font-size: 15px; text-decoration: none">Audit log</a>
+<a href="AdminSetup.dc.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; margin-bottom: -1px; border-bottom: 3px solid transparent; color: #1B1F24; font-size: 15px; text-decoration: none">Setup</a>
+</nav>
+<section aria-labelledby="sites-h" style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px">
+<h2 id="sites-h" style="margin: 0; font-size: 18px; font-weight: 600">Sites</h2>
+<p style="margin: 0; font-size: 14px; color: #59616B">New meetings go to the site the organiser picks, or to their home site on Automatic. Sites that are down, full or not taking new meetings are skipped.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 16px">
+<article style="background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 600">Site X</h3>
+<sc-if value="{{ xAccepting }}" hint-placeholder-val="{{ true }}"><span style="display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; border-radius: 999px; background: #E3F1EA; color: #1D5E3D; font-size: 13px; font-weight: 600"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #1D7A4C"></span>Healthy · accepting meetings</span></sc-if>
+<sc-if value="{{ xDraining }}" hint-placeholder-val="{{ false }}"><span style="display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; border-radius: 999px; background: #FDF3E1; color: #7A4A06; font-size: 13px; font-weight: 600"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 2px; background: #B7791F"></span>Healthy · not taking new meetings</span></sc-if>
+</div>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 2px"><dt style="font-size: 13px; color: #59616B">Meetings</dt><dd style="margin: 0; font-size: 24px; font-weight: 600">4</dd></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><dt style="font-size: 13px; color: #59616B">People</dt><dd style="margin: 0; font-size: 24px; font-weight: 600">52</dd></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><dt style="font-size: 13px; color: #59616B">Video streams</dt><dd style="margin: 0; font-size: 24px; font-weight: 600">18</dd></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><dt style="font-size: 13px; color: #59616B">CPU</dt><dd style="margin: 0; font-size: 24px; font-weight: 600">41%</dd></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><dt style="font-size: 13px; color: #59616B">Memory</dt><dd style="margin: 0; font-size: 24px; font-weight: 600">38%</dd></div>
+</dl>
+<sc-if value="{{ xDraining }}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; padding: 10px 12px; background: #FDF3E1; border: 1px solid #E9C98F; border-radius: 6px; font-size: 14px; line-height: 20px; color: #5E3A05">{{ xNote }}</p>
+</sc-if>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<p style="margin: 0; font-size: 13px; color: #59616B">Status from web app X, 8 seconds ago</p>
+<sc-if value="{{ xAccepting }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ askStopX }}" aria-haspopup="dialog" aria-label="Stop new meetings at site X" style="min-height: 40px; padding: 0 16px; background: #FFFFFF; color: #1B1F24; border: 1px solid #B9C0C9; border-radius: 6px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Stop new meetings</button></sc-if>
+<sc-if value="{{ xDraining }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ resumeX }}" aria-label="Resume new meetings at site X" style="min-height: 40px; padding: 0 16px; background: #FFFFFF; color: #1B1F24; border: 1px solid #B9C0C9; border-radius: 6px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Resume new meetings</button></sc-if>
+</div>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 600">Site Y <span style="font-size: 14px; font-weight: 400; color: #59616B">this site</span></h3>
+<sc-if value="{{ yAccepting }}" hint-placeholder-val="{{ true }}"><span style="display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; border-radius: 999px; background: #E3F1EA; color: #1D5E3D; font-size: 13px; font-weight: 600"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #1D7A4C"></span>Healthy · accepting meetings</span></sc-if>
+<sc-if value="{{ yDraining }}" hint-placeholder-val="{{ false }}"><span style="display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; border-radius: 999px; background: #FDF3E1; color: #7A4A06; font-size: 13px; font-weight: 600"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 2px; background: #B7791F"></span>Healthy · not taking new meetings</span></sc-if>
+</div>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 2px"><dt style="font-size: 13px; color: #59616B">Meetings</dt><dd style="margin: 0; font-size: 24px; font-weight: 600">6</dd></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><dt style="font-size: 13px; color: #59616B">People</dt><dd style="margin: 0; font-size: 24px; font-weight: 600">84</dd></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><dt style="font-size: 13px; color: #59616B">Video streams</dt><dd style="margin: 0; font-size: 24px; font-weight: 600">23</dd></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><dt style="font-size: 13px; color: #59616B">CPU</dt><dd style="margin: 0; font-size: 24px; font-weight: 600">55%</dd></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><dt style="font-size: 13px; color: #59616B">Memory</dt><dd style="margin: 0; font-size: 24px; font-weight: 600">48%</dd></div>
+</dl>
+<sc-if value="{{ yDraining }}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; padding: 10px 12px; background: #FDF3E1; border: 1px solid #E9C98F; border-radius: 6px; font-size: 14px; line-height: 20px; color: #5E3A05">{{ yNote }}</p>
+</sc-if>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<p style="margin: 0; font-size: 13px; color: #59616B">Checked 3 seconds ago</p>
+<sc-if value="{{ yAccepting }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ askStopY }}" aria-haspopup="dialog" aria-label="Stop new meetings at site Y" style="min-height: 40px; padding: 0 16px; background: #FFFFFF; color: #1B1F24; border: 1px solid #B9C0C9; border-radius: 6px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Stop new meetings</button></sc-if>
+<sc-if value="{{ yDraining }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ resumeY }}" aria-label="Resume new meetings at site Y" style="min-height: 40px; padding: 0 16px; background: #FFFFFF; color: #1B1F24; border: 1px solid #B9C0C9; border-radius: 6px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Resume new meetings</button></sc-if>
+</div>
+</article>
+</div>
+</section>
+<section aria-labelledby="live-h" style="display: flex; flex-direction: column; gap: 12px">
+<h2 id="live-h" style="margin: 0; font-size: 18px; font-weight: 600">Live meetings (10)</h2>
+<div style="background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; overflow-x: auto">
+<table style="width: 100%; min-width: 820px; border-collapse: collapse">
+<thead><tr><th scope="col">Meeting</th><th scope="col">Owners</th><th scope="col">Running on</th><th scope="col">Started</th><th scope="col">People</th><th scope="col"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Actions</span></th></tr></thead>
+<tbody>
+<tr><td style="font-weight: 600">Cross-site training</td><td>R. Okafor, Sam Lee</td><td>Site X</td><td>08:45</td><td>31</td><td style="text-align: right"><button type="button" onClick="{{ askEnd0 }}" aria-haspopup="dialog" aria-label="End meeting: Cross-site training" style="min-height: 36px; padding: 0 14px; border: 1px solid #C9A6A3; border-radius: 6px; background: #FFFFFF; color: #9B2C24; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">End meeting</button></td></tr>
+<tr><td style="font-weight: 600">Weekly operations sync</td><td>Sam Lee, Priya Nair</td><td>Site Y</td><td>09:02</td><td>14</td><td style="text-align: right"><button type="button" onClick="{{ askEnd1 }}" aria-haspopup="dialog" aria-label="End meeting: Weekly operations sync" style="min-height: 36px; padding: 0 14px; border: 1px solid #C9A6A3; border-radius: 6px; background: #FFFFFF; color: #9B2C24; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">End meeting</button></td></tr>
+<tr><td style="font-weight: 600">Maintenance planning</td><td>J. Park</td><td>Site Y <span style="color: #59616B">(site X was full)</span></td><td>09:10</td><td>9</td><td style="text-align: right"><button type="button" onClick="{{ askEnd2 }}" aria-haspopup="dialog" aria-label="End meeting: Maintenance planning" style="min-height: 36px; padding: 0 14px; border: 1px solid #C9A6A3; border-radius: 6px; background: #FFFFFF; color: #9B2C24; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">End meeting</button></td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 0; font-size: 14px; color: #59616B">Showing 3 of 10. Meetings at site X are fetched from web app X when this page opens.</p>
+</section>
+</main>
+<sc-if value="{{ showEnd }}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(20, 26, 34, 0.45)">
+<div role="alertdialog" aria-modal="true" aria-labelledby="end-h" aria-describedby="end-d" style="width: 100%; max-width: 460px; box-sizing: border-box; background: #FFFFFF; border-radius: 10px; padding: 28px; box-shadow: 0 16px 48px rgba(20, 30, 45, 0.25); display: flex; flex-direction: column; gap: 16px">
+<h2 id="end-h" style="margin: 0; font-size: 20px; font-weight: 600">End {{ endName }} for everyone?</h2>
+<p id="end-d" style="margin: 0; font-size: 15px; line-height: 22px; color: #3D444C">All {{ endPeople }} people leave the meeting, and its room is deleted. This can't be undone.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px">
+<button type="button" onClick="{{ cancelEnd }}" autofocus style="min-height: 44px; padding: 0 20px; background: #FFFFFF; color: #1B1F24; border: 1px solid #B9C0C9; border-radius: 6px; font: inherit; font-weight: 600; font-size: 15px; cursor: pointer">Keep it running</button>
+<button type="button" onClick="{{ cancelEnd }}" style="min-height: 44px; padding: 0 20px; background: #9B2C24; color: #FFFFFF; border: 0; border-radius: 6px; font: inherit; font-weight: 600; font-size: 15px; cursor: pointer">End meeting</button>
+</div>
+</div>
+</div>
+</sc-if><sc-if value="{{ showStop }}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(20, 26, 34, 0.45)">
+<div role="alertdialog" aria-modal="true" aria-labelledby="stop-h" aria-describedby="stop-d" style="width: 100%; max-width: 460px; box-sizing: border-box; background: #FFFFFF; border-radius: 10px; padding: 28px; box-shadow: 0 16px 48px rgba(20, 30, 45, 0.25); display: flex; flex-direction: column; gap: 16px">
+<h2 id="stop-h" style="margin: 0; font-size: 20px; font-weight: 600">Stop new meetings at site {{ stopSite }}?</h2>
+<p id="stop-d" style="margin: 0; font-size: 15px; line-height: 22px; color: #3D444C">{{ stopBody }}</p>
+<sc-if value="{{ bothOff }}" hint-placeholder-val="{{ false }}">
+<div role="alert" style="background: #FCEFE3; border: 1px solid #E3B58C; border-radius: 6px; padding: 12px 14px; font-size: 14px; line-height: 20px; color: #7A3A06">Site {{ otherSite }} isn't taking new meetings either, so nobody will be able to start one.</div>
+</sc-if>
+<div style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px">
+<button type="button" onClick="{{ cancelStop }}" autofocus style="min-height: 44px; padding: 0 20px; background: #FFFFFF; color: #1B1F24; border: 1px solid #B9C0C9; border-radius: 6px; font: inherit; font-weight: 600; font-size: 15px; cursor: pointer">Cancel</button>
+<button type="button" onClick="{{ confirmStop }}" style="min-height: 44px; padding: 0 20px; background: #9B2C24; color: #FFFFFF; border: 0; border-radius: 6px; font: inherit; font-weight: 600; font-size: 15px; cursor: pointer">Stop new meetings</button>
+</div>
+</div>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"siteX":{"editor":"enum","options":["Accepting","Confirm stop","Not taking new meetings"],"default":"Accepting","section":"State"},"$preview":{"width":1280,"height":1180}}'>
+class Component extends DCLogic {
+renderVals() {
+const tweakX = this.props.siteX ?? 'Accepting';
+const xOff = this.state.xOff ?? (tweakX === 'Not taking new meetings');
+const yOff = this.state.yOff ?? false;
+const confirm = this.state.confirm !== undefined ? this.state.confirm : (tweakX === 'Confirm stop' ? 'X' : null);
+return {
+showEnd: !!this.state.ending,
+endName: this.state.ending ? this.state.ending.name : '',
+endPeople: this.state.ending ? this.state.ending.people : 0,
+cancelEnd: () => this.setState({ ending: null }),
+askEnd0: () => this.setState({ ending: { name: 'Cross-site training', people: 31 } }),
+askEnd1: () => this.setState({ ending: { name: 'Weekly operations sync', people: 14 } }),
+askEnd2: () => this.setState({ ending: { name: 'Maintenance planning', people: 9 } }),
+xAccepting: !xOff,
+xDraining: xOff,
+yAccepting: !yOff,
+yDraining: yOff,
+showStop: !!confirm,
+stopSite: confirm ?? '',
+otherSite: confirm === 'X' ? 'Y' : 'X',
+bothOff: confirm === 'X' ? yOff : xOff,
+xNote: 'Stopped by Sam Lee at 09:31. Its 4 running meetings carry on; ' + (yOff ? "site Y isn't taking new meetings either, so nobody can start one." : 'new meetings go to site Y.'),
+yNote: 'Stopped by Sam Lee just now. Its 6 running meetings carry on; ' + (xOff ? "site X isn't taking new meetings either, so nobody can start one." : 'new meetings go to site X.'),
+stopBody: "Meetings already running there carry on, and organisers can't pick site " + (confirm ?? '') + ' until you resume. ' + ((confirm === 'X' ? yOff : xOff) ? '' : 'Automatic sends new meetings to site ' + (confirm === 'X' ? 'Y' : 'X') + '. ') + 'Use this before maintenance.',
+askStopX: () => this.setState({ confirm: 'X' }),
+askStopY: () => this.setState({ confirm: 'Y' }),
+cancelStop: () => this.setState({ confirm: null }),
+confirmStop: () => this.setState(confirm === 'X' ? { confirm: null, xOff: true } : { confirm: null, yOff: true }),
+resumeX: () => this.setState({ xOff: false }),
+resumeY: () => this.setState({ yOff: false })
+};
+}
+}
+</script>
+</body>
+</html>

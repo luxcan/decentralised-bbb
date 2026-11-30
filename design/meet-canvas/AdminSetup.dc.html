@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Meet – Admin setup</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:#1B1F24;background:#F4F5F7}
+a{color:#1F5FBF}a:hover{color:#174A96}
+summary{list-style:none}summary::-webkit-details-marker{display:none}.meet-menu a:hover{background:#F4F5F7;color:#1B1F24}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid #E4E7EB;font-size:14px;vertical-align:middle}
+th{font-size:13px;font-weight:600;color:#59616B;background:#F9FAFB}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #F4F5F7">
+<header style="background: #FFFFFF; border-bottom: 1px solid #D8DCE1">
+<div style="max-width: 1120px; margin: 0 auto; padding: 8px 24px; min-height: 56px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px">
+<a href="Home.dc.html" style="display: flex; align-items: center; gap: 8px; font-size: 18px; font-weight: 700; color: #1B1F24; text-decoration: none"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F5FBF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"></rect><path d="M16 10l6-3v10l-6-3z"></path></svg>Meet</a>
+<nav aria-label="Main" style="display: flex; gap: 4px; flex: 1 1 auto">
+<a href="Home.dc.html" style="display: flex; align-items: center; min-height: 40px; padding: 0 12px; border-radius: 6px; color: #1B1F24; font-size: 15px; text-decoration: none">Rooms</a>
+<a href="Admin.dc.html" aria-current="page" style="display: flex; align-items: center; min-height: 40px; padding: 0 12px; border-radius: 6px; background: #E8EFFA; color: #174A96; font-size: 15px; font-weight: 600; text-decoration: none">Admin</a>
+</nav>
+<details class="meet-menu" style="position: relative">
+<summary aria-label="Account menu for Sam Lee" style="display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 8px 0 4px; border-radius: 999px; cursor: pointer; font-size: 14px; font-weight: 600; color: #1B1F24"><span aria-hidden="true" style="width: 32px; height: 32px; border-radius: 50%; background: #1F5FBF; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700">SL</span>Sam Lee<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#59616B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<div style="position: absolute; right: 0; top: calc(100% + 6px); z-index: 10; width: 240px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; box-shadow: 0 8px 24px rgba(20, 30, 45, 0.14); padding: 6px; display: flex; flex-direction: column; gap: 2px">
+<div style="padding: 8px 10px 10px; margin-bottom: 4px; border-bottom: 1px solid #E4E7EB; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; font-weight: 600">Sam Lee</span><span style="font-size: 13px; color: #59616B">slee · signed in at site Y</span></div>
+<a href="ChangePassword.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 10px; border-radius: 6px; color: #1B1F24; text-decoration: none; font-size: 14px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#59616B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"></circle><path d="M10.8 12.2L20 3M17 6l3 3M15 8l2 2"></path></svg>Change password</a>
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 10px; border-radius: 6px; color: #1B1F24; text-decoration: none; font-size: 14px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#59616B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4h4a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-4M10 17l-5-5 5-5M5 12h11"></path></svg>Sign out</a>
+</div>
+</details>
+</div>
+</header>
+<main style="max-width: 1120px; margin: 0 auto; padding: 32px 24px 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<h1 style="margin: 0; font-size: 26px; font-weight: 600">Admin</h1>
+<nav aria-label="Admin sections" style="display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid #D8DCE1">
+<a href="Admin.dc.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; margin-bottom: -1px; border-bottom: 3px solid transparent; color: #1B1F24; font-size: 15px; text-decoration: none">Overview</a>
+<a href="AdminAudit.dc.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; margin-bottom: -1px; border-bottom: 3px solid transparent; color: #1B1F24; font-size: 15px; text-decoration: none">Audit log</a>
+<a href="AdminSetup.dc.html" aria-current="page" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; margin-bottom: -1px; border-bottom: 3px solid #1F5FBF; color: #174A96; font-size: 15px; font-weight: 600; text-decoration: none">Setup</a>
+</nav>
+<p style="margin: 0; font-size: 15px; line-height: 22px; color: #3D444C">Read-only. These come from each web app's configuration, set when it's deployed. Changing one, or adding a site, goes through a change request to the infrastructure team.</p>
+<section aria-labelledby="setup-sites-h" style="display: flex; flex-direction: column; gap: 12px">
+<h2 id="setup-sites-h" style="margin: 0; font-size: 18px; font-weight: 600">Sites</h2>
+<div style="background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; overflow-x: auto">
+<table style="width: 100%; min-width: 860px; border-collapse: collapse">
+<thead><tr><th scope="col">Site</th><th scope="col">Address</th><th scope="col">Versions</th><th scope="col">Peer certificate expires</th><th scope="col">HTTPS certificate expires</th></tr></thead>
+<tbody>
+<tr><td style="font-weight: 600">Site X</td><td style="font-family: Consolas, monospace; font-size: 13px">x.bbb.internal</td><td>Meet 1.4.0 · BBB 3.0.39</td><td>12 Mar 2027</td><td>12 Mar 2027</td></tr>
+<tr><td style="font-weight: 600">Site Y <span style="font-weight: 400; color: #59616B">this site</span></td><td style="font-family: Consolas, monospace; font-size: 13px">y.bbb.internal</td><td>Meet 1.4.0 · BBB 3.0.39</td><td><span style="display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; border-radius: 999px; background: #FDF3E1; color: #7A4A06; font-size: 13px; font-weight: 600"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"></path><path d="M12 10v5M12 18v.5"></path></svg>21 Dec 2026 · in 21 days</span></td><td>4 Jun 2027</td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #59616B">If a peer certificate expires, the two sites stop seeing each other: each one then shows and starts only its own meetings. Renew it at least 30 days ahead.</p>
+</section>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 16px">
+<section aria-labelledby="setup-meet-h" style="background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 12px">
+<h2 id="setup-meet-h" style="margin: 0; font-size: 18px; font-weight: 600">Meetings</h2>
+<dl style="margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px 16px; font-size: 14px">
+<dt style="color: #59616B">Live meetings per organiser</dt><dd style="margin: 0">2, at both sites together</dd>
+<dt style="color: #59616B">Meeting ends</dt><dd style="margin: 0">1 minute after the last person leaves</dd>
+<dt style="color: #59616B">If nobody joins</dt><dd style="margin: 0">Ends after 5 minutes</dd>
+<dt style="color: #59616B">Presentation upload</dt><dd style="margin: 0">One file, up to 30 MB</dd>
+<dt style="color: #59616B">Recording</dt><dd style="margin: 0">Off, always</dd>
+</dl>
+</section>
+<section aria-labelledby="setup-load-h" style="background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 12px">
+<h2 id="setup-load-h" style="margin: 0; font-size: 18px; font-weight: 600">Load levels</h2>
+<dl style="margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px 16px; font-size: 14px">
+<dt style="color: #59616B">Full at</dt><dd style="margin: 0">120 people or 40 video streams</dd>
+<dt style="color: #59616B">Also full at</dt><dd style="margin: 0">CPU 85% or memory 85%</dd>
+<dt style="color: #59616B">Busy from</dt><dd style="margin: 0">60% of full</dd>
+<dt style="color: #59616B">Status checked</dt><dd style="margin: 0">Every 10 seconds; the other site every 15</dd>
+<dt style="color: #59616B">Site unavailable after</dt><dd style="margin: 0">45 seconds without a status</dd>
+</dl>
+</section>
+<section aria-labelledby="setup-roles-h" style="background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; padding: 20px 24px; display: flex; flex-direction: column; gap: 12px">
+<h2 id="setup-roles-h" style="margin: 0; font-size: 18px; font-weight: 600">Roles and sign-in</h2>
+<dl style="margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px 16px; font-size: 14px">
+<dt style="color: #59616B">Admins</dt><dd style="margin: 0; font-family: Consolas, monospace; font-size: 13px">Meet-Admins</dd>
+<dt style="color: #59616B">Organisers</dt><dd style="margin: 0; font-family: Consolas, monospace; font-size: 13px">Meet-Organisers</dd>
+<dt style="color: #59616B">Everyone else</dt><dd style="margin: 0">Any System O user can sign in and join</dd>
+<dt style="color: #59616B">Directory</dt><dd style="margin: 0">System O Active Directory, over LDAPS</dd>
+</dl>
+</section>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1000}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

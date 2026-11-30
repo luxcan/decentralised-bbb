@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Meet – Audit log</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:#1B1F24;background:#F4F5F7}
+a{color:#1F5FBF}a:hover{color:#174A96}
+summary{list-style:none}summary::-webkit-details-marker{display:none}.meet-menu a:hover{background:#F4F5F7;color:#1B1F24}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid #E4E7EB;font-size:14px;vertical-align:middle}
+th{font-size:13px;font-weight:600;color:#59616B;background:#F9FAFB}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #F4F5F7">
+<header style="background: #FFFFFF; border-bottom: 1px solid #D8DCE1">
+<div style="max-width: 1120px; margin: 0 auto; padding: 8px 24px; min-height: 56px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px">
+<a href="Home.dc.html" style="display: flex; align-items: center; gap: 8px; font-size: 18px; font-weight: 700; color: #1B1F24; text-decoration: none"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F5FBF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"></rect><path d="M16 10l6-3v10l-6-3z"></path></svg>Meet</a>
+<nav aria-label="Main" style="display: flex; gap: 4px; flex: 1 1 auto">
+<a href="Home.dc.html" style="display: flex; align-items: center; min-height: 40px; padding: 0 12px; border-radius: 6px; color: #1B1F24; font-size: 15px; text-decoration: none">Rooms</a>
+<a href="Admin.dc.html" aria-current="page" style="display: flex; align-items: center; min-height: 40px; padding: 0 12px; border-radius: 6px; background: #E8EFFA; color: #174A96; font-size: 15px; font-weight: 600; text-decoration: none">Admin</a>
+</nav>
+<details class="meet-menu" style="position: relative">
+<summary aria-label="Account menu for Sam Lee" style="display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 8px 0 4px; border-radius: 999px; cursor: pointer; font-size: 14px; font-weight: 600; color: #1B1F24"><span aria-hidden="true" style="width: 32px; height: 32px; border-radius: 50%; background: #1F5FBF; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700">SL</span>Sam Lee<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#59616B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<div style="position: absolute; right: 0; top: calc(100% + 6px); z-index: 10; width: 240px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; box-shadow: 0 8px 24px rgba(20, 30, 45, 0.14); padding: 6px; display: flex; flex-direction: column; gap: 2px">
+<div style="padding: 8px 10px 10px; margin-bottom: 4px; border-bottom: 1px solid #E4E7EB; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; font-weight: 600">Sam Lee</span><span style="font-size: 13px; color: #59616B">slee · signed in at site Y</span></div>
+<a href="ChangePassword.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 10px; border-radius: 6px; color: #1B1F24; text-decoration: none; font-size: 14px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#59616B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"></circle><path d="M10.8 12.2L20 3M17 6l3 3M15 8l2 2"></path></svg>Change password</a>
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 10px; border-radius: 6px; color: #1B1F24; text-decoration: none; font-size: 14px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#59616B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4h4a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-4M10 17l-5-5 5-5M5 12h11"></path></svg>Sign out</a>
+</div>
+</details>
+</div>
+</header>
+<main style="max-width: 1120px; margin: 0 auto; padding: 32px 24px 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<h1 style="margin: 0; font-size: 26px; font-weight: 600">Admin</h1>
+<nav aria-label="Admin sections" style="display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid #D8DCE1">
+<a href="Admin.dc.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; margin-bottom: -1px; border-bottom: 3px solid transparent; color: #1B1F24; font-size: 15px; text-decoration: none">Overview</a>
+<a href="AdminAudit.dc.html" aria-current="page" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; margin-bottom: -1px; border-bottom: 3px solid #1F5FBF; color: #174A96; font-size: 15px; font-weight: 600; text-decoration: none">Audit log</a>
+<a href="AdminSetup.dc.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; margin-bottom: -1px; border-bottom: 3px solid transparent; color: #1B1F24; font-size: 15px; text-decoration: none">Setup</a>
+</nav>
+<section aria-labelledby="audit-h" style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<h2 id="audit-h" style="margin: 0; font-size: 18px; font-weight: 600">Audit log</h2>
+<button type="button" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px; background: #FFFFFF; color: #1B1F24; border: 1px solid #B9C0C9; border-radius: 6px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>Export CSV</button>
+</div>
+<form role="search" aria-label="Filter events" style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; align-items: end; background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; padding: 16px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">From
+<input type="date" value="2026-11-30" style="min-height: 40px; box-sizing: border-box; padding: 0 10px; border: 1px solid #858E99; border-radius: 6px; font: inherit; font-weight: 400; font-size: 14px; color: #1B1F24">
+</label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">To
+<input type="date" value="2026-11-30" style="min-height: 40px; box-sizing: border-box; padding: 0 10px; border: 1px solid #858E99; border-radius: 6px; font: inherit; font-weight: 400; font-size: 14px; color: #1B1F24">
+</label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Site
+<select style="min-height: 40px; box-sizing: border-box; padding: 0 10px; border: 1px solid #858E99; border-radius: 6px; font: inherit; font-weight: 400; font-size: 14px; color: #1B1F24; background: #FFFFFF"><option selected>Both sites</option><option>Site X</option><option>Site Y</option></select>
+</label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Event
+<select style="min-height: 40px; box-sizing: border-box; padding: 0 10px; border: 1px solid #858E99; border-radius: 6px; font: inherit; font-weight: 400; font-size: 14px; color: #1B1F24; background: #FFFFFF"><option selected>All events</option><option>Sign-ins</option><option>Meetings</option><option>Owners and room passwords</option><option>Admin actions</option><option>Peer calls</option></select>
+</label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">User or meeting
+<input type="search" placeholder="for example slee" style="min-height: 40px; box-sizing: border-box; padding: 0 10px; border: 1px solid #858E99; border-radius: 6px; font: inherit; font-weight: 400; font-size: 14px; color: #1B1F24">
+</label>
+</form>
+<div style="background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; overflow-x: auto">
+<table style="width: 100%; min-width: 860px; border-collapse: collapse">
+<caption style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Audit events, newest first</caption>
+<thead><tr><th scope="col">Time</th><th scope="col">Site</th><th scope="col">User</th><th scope="col">Event</th><th scope="col">Details</th></tr></thead>
+<tbody>
+<tr><td>09:31:04</td><td>Y</td><td>Sam Lee</td><td style="font-weight: 600">Stopped new meetings</td><td>Site X. Running meetings carry on</td></tr>
+<tr><td>09:24:47</td><td>X</td><td>R. Okafor</td><td style="font-weight: 600">Room password changed</td><td>Cross-site training</td></tr>
+<tr><td>09:20:12</td><td>Y</td><td>M. Chen</td><td style="font-weight: 600">Meeting started</td><td>Safety briefing, on site Y</td></tr>
+<tr><td>09:18:30</td><td>Y</td><td>Sam Lee</td><td style="font-weight: 600">Owner added</td><td>Weekly operations sync: Priya Nair</td></tr>
+<tr><td>09:12:55</td><td>Y</td><td>dsilva</td><td><span style="display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: #9B2C24"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v6M12 16.5v.5"></path></svg>Sign-in failed</span></td><td>Wrong password, second try</td></tr>
+<tr><td>09:10:03</td><td>Y</td><td>J. Park</td><td style="font-weight: 600">Meeting started</td><td>Maintenance planning, on site Y (site X was full)</td></tr>
+<tr><td>09:06:41</td><td>Y</td><td>System</td><td><span style="display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: #9B2C24"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v6M12 16.5v.5"></path></svg>Peer call failed</span></td><td>Join link from web app X timed out; retried and succeeded</td></tr>
+<tr><td>08:58:19</td><td>Y</td><td>Sam Lee</td><td style="font-weight: 600">Meeting ended by admin</td><td>Night shift handover, on site Y</td></tr>
+<tr><td>08:52:36</td><td>Y</td><td>Sam Lee</td><td style="font-weight: 600">Password changed</td><td>Own System O password</td></tr>
+<tr><td>08:45:00</td><td>X</td><td>R. Okafor</td><td style="font-weight: 600">Meeting started</td><td>Cross-site training, on site X</td></tr>
+</tbody>
+</table>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<p style="margin: 0; font-size: 14px; color: #59616B">Showing 1–10 of 248 events</p>
+<nav aria-label="Pages" style="display: flex; gap: 8px">
+<button type="button" disabled style="min-height: 40px; padding: 0 14px; background: #FFFFFF; color: #858E99; border: 1px solid #D8DCE1; border-radius: 6px; font: inherit; font-size: 14px; font-weight: 600; cursor: not-allowed">Previous</button>
+<button type="button" style="min-height: 40px; padding: 0 14px; background: #FFFFFF; color: #1B1F24; border: 1px solid #B9C0C9; border-radius: 6px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Next</button>
+</nav>
+</div>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #59616B">Each site keeps its own events; this view combines both. If a site can't be reached, the page says so and shows only the other site's events. Passwords are never logged. Events older than the retention period are removed automatically.</p>
+</section>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1000}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

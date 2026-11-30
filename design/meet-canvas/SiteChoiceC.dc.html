@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Site choice – Option C, summary with Change</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:#1B1F24;background:#F4F5F7}
+a{color:#1F5FBF}a:hover{color:#174A96}
+</style>
+</helmet>
+<div style="width: 760px; box-sizing: border-box; padding: 32px; background: #F4F5F7">
+<form style="margin: 0; background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 14px; font-weight: 600">Runs on</span>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-size: 15px">
+<span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: {{ dot }}"></span>
+<span><strong>{{ siteName }}</strong> <span style="color: #59616B">· {{ siteNote }}</span></span>
+<sc-if value="{{ collapsed }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ open }}" style="padding: 0; border: 0; background: transparent; color: #1F5FBF; font: inherit; font-size: 14px; font-weight: 600; text-decoration: underline; cursor: pointer">Change</button></sc-if>
+</div>
+</div>
+<sc-if value="{{ expanded }}" hint-placeholder-val="{{ false }}">
+<div role="radiogroup" aria-label="Site to host the meeting" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border: 1px solid #858E99; border-radius: 6px; overflow: hidden">
+<sc-for list="{{ options }}" as="opt" hint-placeholder-count="3">
+<button type="button" role="radio" aria-checked="{{ opt.checked }}" onClick="{{ opt.pick }}" style="{{ opt.style }}"><span style="font-weight: 600">{{ opt.label }}</span><span style="font-size: 12px">{{ opt.load }}</span></button>
+</sc-for>
+</div>
+<sc-if value="{{ warnBusy }}" hint-placeholder-val="{{ false }}">
+<p role="status" style="margin: 0; padding: 10px 12px; background: #FCEFE3; border: 1px solid #E3B58C; border-radius: 6px; font-size: 13px; line-height: 18px; color: #5E2E05">Site Y is busy, so video may be choppier. If it fills up before you start, Meet asks before using site X.</p>
+</sc-if>
+<p style="margin: 0; font-size: 13px; line-height: 18px; color: #59616B">Tip: pick the site where most of your people are. It keeps traffic off the link between sites.</p>
+</sc-if>
+</form>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":760,"height":360}}'>
+class Component extends DCLogic {
+renderVals() {
+const choice = this.state.choice ?? 'auto';
+const open = !!this.state.open;
+const base = 'display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 56px; padding: 6px; border: 0; border-left: 1px solid #C3C9D1; font: inherit; font-size: 14px; cursor: pointer;';
+const sites = [
+{ id: 'auto', label: 'Automatic', load: 'site Y now' },
+{ id: 'x', label: 'Site X', load: 'Light · 52 people' },
+{ id: 'y', label: 'Site Y', load: 'Busy · 84 people' }
+];
+const options = sites.map((s, i) => ({
+...s,
+checked: s.id === choice ? 'true' : 'false',
+pick: () => this.setState({ choice: s.id }),
+style: base + (i === 0 ? ' border-left: 0;' : '') + (s.id === choice ? ' background: #1F5FBF; color: #FFFFFF;' : ' background: #FFFFFF; color: #1B1F24;')
+}));
+const summary = {
+auto: { siteName: 'Site Y (automatic)', siteNote: 'your site, not busy enough to move', dot: '#1D7A4C' },
+x: { siteName: 'Site X', siteNote: 'light load', dot: '#1D7A4C' },
+y: { siteName: 'Site Y', siteNote: 'busy', dot: '#C9773A' }
+}[choice];
+return {
+...summary,
+collapsed: !open,
+expanded: open,
+open: () => this.setState({ open: true }),
+options,
+warnBusy: choice === 'y'
+};
+}
+}
+</script>
+</body>
+</html>

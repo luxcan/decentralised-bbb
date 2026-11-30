@@ -1,0 +1,54 @@
+{
+  "v": 3,
+  "createdOnFiles": {"v": 1, "at": "2026-11-30T10:00:00Z"},
+  "title": "BBB Meet web app – UI and flows",
+  "launch": {"view": "canvas", "page": "screens"},
+  "pages": [
+    {"id": "screens", "name": "Screens"},
+    {"id": "site-down", "name": "Site down"},
+    {"id": "flows", "name": "Flow map"},
+    {"id": "site-choice", "name": "Site choice (options)"}
+  ],
+  "boards": {
+    "Main.dc.html": {"x": 0, "y": 0, "w": 1280, "h": 800, "title": "Sign in", "page": "screens", "expand": "fill", "is_interactive": true},
+    "Home.dc.html": {"x": 1360, "y": 0, "w": 1280, "h": 900, "title": "Rooms – Live now", "page": "screens", "expand": "fill", "is_interactive": true},
+    "NewRoom.dc.html": {"x": 2720, "y": 0, "w": 1280, "h": 960, "title": "New meeting", "page": "screens", "expand": "fill", "is_interactive": true},
+    "Room.dc.html": {"x": 0, "y": 1400, "w": 1280, "h": 1000, "title": "Manage meeting (owner)", "page": "screens", "expand": "fill", "is_interactive": true},
+    "AccessCode.dc.html": {"x": 1360, "y": 1400, "w": 1280, "h": 900, "title": "Room password (dialog over Live now)", "page": "screens", "expand": "fill", "is_interactive": true},
+    "Admin.dc.html": {"x": 0, "y": 2800, "w": 1280, "h": 1180, "title": "Admin – Overview", "page": "screens", "expand": "fill", "is_interactive": true},
+    "AdminAudit.dc.html": {"x": 1360, "y": 2800, "w": 1280, "h": 1000, "title": "Admin – Audit log", "page": "screens", "expand": "fill", "is_interactive": true},
+    "AdminSetup.dc.html": {"x": 2720, "y": 2800, "w": 1280, "h": 1000, "title": "Admin – Setup", "page": "screens", "expand": "fill", "is_interactive": true},
+    "ChangePassword.dc.html": {"x": 4080, "y": 2800, "w": 1280, "h": 900, "title": "Change password (dialog from the account menu)", "page": "screens", "expand": "fill", "is_interactive": true},
+    "RoomsSiteDown.dc.html": {"x": 0, "y": 0, "w": 1280, "h": 800, "title": "Rooms while site X is down", "page": "site-down", "expand": "fill", "is_interactive": true},
+    "AdminSiteDown.dc.html": {"x": 1360, "y": 0, "w": 1280, "h": 1000, "title": "Admin while site X is down", "page": "site-down", "expand": "fill", "is_interactive": true},
+    "FlowMap.dc.html": {"x": 0, "y": 0, "w": 1952, "h": 1344, "title": "User flows", "page": "flows"},
+    "SiteChoiceA.dc.html": {"x": 0, "y": 0, "w": 760, "h": 460, "title": "Option A – cards with load", "page": "site-choice"},
+    "SiteChoiceB.dc.html": {"x": 840, "y": 0, "w": 760, "h": 380, "title": "Option B – dropdown with load strip", "page": "site-choice"},
+    "SiteChoiceC.dc.html": {"x": 1680, "y": 0, "w": 760, "h": 360, "title": "Option C – automatic, with Change", "page": "site-choice", "is_interactive": true}
+  },
+  "order": [
+    "Main.dc.html",
+    "Home.dc.html",
+    "NewRoom.dc.html",
+    "Room.dc.html",
+    "AccessCode.dc.html",
+    "Admin.dc.html",
+    "AdminAudit.dc.html",
+    "AdminSetup.dc.html",
+    "ChangePassword.dc.html",
+    "RoomsSiteDown.dc.html",
+    "AdminSiteDown.dc.html",
+    "FlowMap.dc.html",
+    "SiteChoiceA.dc.html",
+    "SiteChoiceB.dc.html",
+    "SiteChoiceC.dc.html"
+  ],
+  "notes": {
+    "row1": {"x": 0, "y": -300, "text": "Sign in and rooms", "kind": "title1", "maxW": 5360, "page": "screens"},
+    "row2": {"x": 0, "y": 1100, "text": "Joining and managing a meeting", "kind": "title1", "maxW": 2640, "page": "screens"},
+    "row3": {"x": 0, "y": 2500, "text": "Admin and account", "kind": "title1", "maxW": 5360, "page": "screens"},
+    "down": {"x": 0, "y": -300, "text": "When site X is down (user at site Y)", "kind": "title1", "maxW": 2640, "page": "site-down"},
+    "sitechoice": {"x": 0, "y": -300, "text": "New meeting: choosing where it runs", "kind": "title1", "maxW": 2440, "page": "site-choice"}
+  },
+  "designSystems": []
+}

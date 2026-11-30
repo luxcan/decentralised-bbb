@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Site choice – Option A, cards</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:#1B1F24;background:#F4F5F7}
+a{color:#1F5FBF}a:hover{color:#174A96}
+</style>
+</helmet>
+<div style="width: 760px; box-sizing: border-box; padding: 32px; background: #F4F5F7">
+<form style="margin: 0; background: #FFFFFF; border: 1px solid #D8DCE1; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<fieldset style="margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: 10px">
+<legend style="padding: 0; margin-bottom: 4px; font-size: 14px; font-weight: 600">Where should the meeting run?</legend>
+<label style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border: 2px solid #1F5FBF; border-radius: 8px; background: #F5F8FD; cursor: pointer">
+<input type="radio" name="site" checked style="width: 20px; height: 20px; margin: 2px 0 0; accent-color: #1F5FBF">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; font-weight: 600">Automatic <span style="font-weight: 400; color: #174A96">· recommended</span></span><span style="font-size: 14px; color: #59616B">Your site, unless it's busy or down. Right now that's site Y.</span></span>
+</label>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<label style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border: 1px solid #C3C9D1; border-radius: 8px; cursor: pointer">
+<input type="radio" name="site" style="width: 20px; height: 20px; margin: 2px 0 0; accent-color: #1F5FBF">
+<span style="flex: 1; display: flex; flex-direction: column; gap: 8px">
+<span style="display: flex; justify-content: space-between; gap: 8px; font-size: 15px; font-weight: 600">Site X<span style="padding: 1px 8px; border-radius: 999px; background: #E3F1EA; color: #1D5E3D; font-size: 12px; font-weight: 700">Light</span></span>
+<span aria-hidden="true" style="height: 6px; border-radius: 3px; background: #E4E7EB; overflow: hidden"><span style="display: block; width: 38%; height: 100%; background: #1D7A4C"></span></span>
+<span style="font-size: 13px; color: #59616B">4 meetings · 52 people</span>
+</span>
+</label>
+<label style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border: 1px solid #C3C9D1; border-radius: 8px; cursor: pointer">
+<input type="radio" name="site" style="width: 20px; height: 20px; margin: 2px 0 0; accent-color: #1F5FBF">
+<span style="flex: 1; display: flex; flex-direction: column; gap: 8px">
+<span style="display: flex; justify-content: space-between; gap: 8px; font-size: 15px; font-weight: 600"><span>Site Y <span style="font-weight: 400; color: #59616B">· your site</span></span><span style="padding: 1px 8px; border-radius: 999px; background: #FCEFE3; color: #7A3A06; font-size: 12px; font-weight: 700">Busy</span></span>
+<span aria-hidden="true" style="height: 6px; border-radius: 3px; background: #E4E7EB; overflow: hidden"><span style="display: block; width: 74%; height: 100%; background: #C9773A"></span></span>
+<span style="font-size: 13px; color: #59616B">6 meetings · 84 people</span>
+</span>
+</label>
+</div>
+</fieldset>
+<p style="margin: 0; font-size: 13px; line-height: 18px; color: #59616B">A full or unavailable site can't be picked. If your choice fills up before you press Start, Meet asks before using the other site.</p>
+</form>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":760,"height":460}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
